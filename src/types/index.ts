@@ -1,0 +1,5 @@
+export interface UserProfile { id: string; login: string; name: string | null; email: string | null; avatarUrl: string | null; bio: string | null; publicRepos: number; followers: number; following: number; xp: number; level: number; streak: number; streakFreezes: number; lastSyncedAt: string | null; }
+export interface DailyAggregate { date: string; commits: number; prsOpened: number; prsMerged: number; issuesClosed: number; releases: number; reviews: number; docCommits: number; testCommits: number; xpEarned: number; }
+export interface QuestWithProgress { id: string; type: "DAILY" | "WEEKLY" | "SPECIAL"; title: string; description: string; icon: string; xpReward: number; progress: number; target: number; completed: boolean; }
+export interface LeaderboardEntry { rank: number; login: string; name: string | null; avatarUrl: string | null; xp: number; level: number; streak: number; levelInfo: { title: string; color: string }; }
+export interface Badge { id: string; name: string; description: string; icon: string; rarity: "COMMON" | "RARE" | "EPIC" | "LEGENDARY"; earned: boolean; earnedAt?: string; }

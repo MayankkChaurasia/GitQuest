@@ -1,0 +1,586 @@
+{
+  "users": [
+    {
+      "id": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "githubId": "189745709",
+      "login": "MayankkChaurasia",
+      "name": "Mayank Chaurasia ",
+      "email": "mayankchaurasia1506@gmail.com",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/189745709?v=4",
+      "bio": "🚀 Full Stack Developer |\r\n🤖 AI / ML Builder |\r\n⚡ Build • Ship • Iterate ",
+      "publicRepos": 23,
+      "followers": 13,
+      "following": 17,
+      "githubToken": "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",
+      "xp": 247,
+      "level": 2,
+      "streak": 0,
+      "streakFreezes": 1,
+      "createdAt": "2026-03-13T20:30:40.218Z",
+      "updatedAt": "2026-03-13T20:55:40.360Z",
+      "lastSyncedAt": "2026-03-13T20:55:40.360Z"
+    }
+  ],
+  "dailyAggregates": [
+    {
+      "id": "8f52e10f-23d2-4511-9b2c-814c074cf084",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "date": "2026-03-08",
+      "commits": 29,
+      "prsOpened": 0,
+      "prsMerged": 0,
+      "issuesClosed": 0,
+      "releases": 0,
+      "reviews": 0,
+      "docCommits": 0,
+      "testCommits": 0,
+      "xpEarned": 97
+    },
+    {
+      "id": "f31135fb-b6e0-4c97-9a4a-ce3f4f4ba1b6",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "date": "2025-09-21",
+      "commits": 6,
+      "prsOpened": 0,
+      "prsMerged": 0,
+      "issuesClosed": 0,
+      "releases": 0,
+      "reviews": 0,
+      "docCommits": 0,
+      "testCommits": 0,
+      "xpEarned": 30
+    },
+    {
+      "id": "c0d5336a-32e9-481f-b9a6-2c6e4e166a21",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "date": "2026-03-01",
+      "commits": 7,
+      "prsOpened": 0,
+      "prsMerged": 0,
+      "issuesClosed": 0,
+      "releases": 0,
+      "reviews": 0,
+      "docCommits": 0,
+      "testCommits": 0,
+      "xpEarned": 35
+    },
+    {
+      "id": "afe1415a-4f7e-45aa-812d-e35f4987f663",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "date": "2025-10-13",
+      "commits": 3,
+      "prsOpened": 0,
+      "prsMerged": 0,
+      "issuesClosed": 0,
+      "releases": 0,
+      "reviews": 0,
+      "docCommits": 0,
+      "testCommits": 0,
+      "xpEarned": 15
+    },
+    {
+      "id": "7fc740f4-010a-499e-b5ec-af5c39d79cbf",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "date": "2025-09-23",
+      "commits": 1,
+      "prsOpened": 0,
+      "prsMerged": 0,
+      "issuesClosed": 0,
+      "releases": 0,
+      "reviews": 0,
+      "docCommits": 0,
+      "testCommits": 0,
+      "xpEarned": 5
+    },
+    {
+      "id": "5146ba71-3ecb-425e-84bc-5ae10958c444",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "date": "2025-09-11",
+      "commits": 1,
+      "prsOpened": 0,
+      "prsMerged": 0,
+      "issuesClosed": 0,
+      "releases": 0,
+      "reviews": 0,
+      "docCommits": 0,
+      "testCommits": 0,
+      "xpEarned": 5
+    },
+    {
+      "id": "e92bebe1-2e0d-4cd2-a56a-4b55798235ef",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "date": "2025-10-12",
+      "commits": 4,
+      "prsOpened": 0,
+      "prsMerged": 0,
+      "issuesClosed": 0,
+      "releases": 0,
+      "reviews": 0,
+      "docCommits": 0,
+      "testCommits": 0,
+      "xpEarned": 20
+    },
+    {
+      "id": "5b216ab5-90ae-4c41-87c6-b5f8ce926922",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "date": "2025-10-15",
+      "commits": 3,
+      "prsOpened": 0,
+      "prsMerged": 0,
+      "issuesClosed": 0,
+      "releases": 0,
+      "reviews": 0,
+      "docCommits": 0,
+      "testCommits": 0,
+      "xpEarned": 15
+    },
+    {
+      "id": "901f2400-f6a2-444e-bdb9-b6fbe980c80d",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "date": "2025-10-16",
+      "commits": 2,
+      "prsOpened": 0,
+      "prsMerged": 0,
+      "issuesClosed": 0,
+      "releases": 0,
+      "reviews": 0,
+      "docCommits": 0,
+      "testCommits": 0,
+      "xpEarned": 10
+    },
+    {
+      "id": "389bf2b5-7555-4a86-9da6-c2a50570b640",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "date": "2026-03-12",
+      "commits": 2,
+      "prsOpened": 0,
+      "prsMerged": 0,
+      "issuesClosed": 0,
+      "releases": 0,
+      "reviews": 0,
+      "docCommits": 0,
+      "testCommits": 0,
+      "xpEarned": 10
+    },
+    {
+      "id": "5e30cb8f-09bf-482a-8d16-541e01672364",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "date": "2026-03-11",
+      "commits": 1,
+      "prsOpened": 0,
+      "prsMerged": 0,
+      "issuesClosed": 0,
+      "releases": 0,
+      "reviews": 0,
+      "docCommits": 0,
+      "testCommits": 0,
+      "xpEarned": 5
+    }
+  ],
+  "questTemplates": [
+    {
+      "type": "DAILY",
+      "title": "Morning Coder",
+      "description": "Push 1 meaningful commit",
+      "icon": "🌅",
+      "xpReward": 25,
+      "condition": {
+        "field": "commits",
+        "op": "gte",
+        "value": 1
+      },
+      "sortOrder": 1,
+      "id": "morning-coder",
+      "isActive": true,
+      "createdAt": "2026-03-13T20:07:29.677Z"
+    },
+    {
+      "type": "DAILY",
+      "title": "Issue Slayer",
+      "description": "Close 1 issue",
+      "icon": "⚔️",
+      "xpReward": 20,
+      "condition": {
+        "field": "issuesClosed",
+        "op": "gte",
+        "value": 1
+      },
+      "sortOrder": 2,
+      "id": "issue-slayer",
+      "isActive": true,
+      "createdAt": "2026-03-13T20:07:29.678Z"
+    },
+    {
+      "type": "DAILY",
+      "title": "Doc Writer",
+      "description": "Update README or docs",
+      "icon": "📝",
+      "xpReward": 30,
+      "condition": {
+        "field": "docCommits",
+        "op": "gte",
+        "value": 1
+      },
+      "sortOrder": 3,
+      "id": "doc-writer",
+      "isActive": true,
+      "createdAt": "2026-03-13T20:07:29.678Z"
+    },
+    {
+      "type": "DAILY",
+      "title": "Test Architect",
+      "description": "Write 1 test commit",
+      "icon": "🧪",
+      "xpReward": 35,
+      "condition": {
+        "field": "testCommits",
+        "op": "gte",
+        "value": 1
+      },
+      "sortOrder": 4,
+      "id": "test-architect",
+      "isActive": true,
+      "createdAt": "2026-03-13T20:07:29.678Z"
+    },
+    {
+      "type": "DAILY",
+      "title": "PR Opener",
+      "description": "Open a pull request",
+      "icon": "🔀",
+      "xpReward": 20,
+      "condition": {
+        "field": "prsOpened",
+        "op": "gte",
+        "value": 1
+      },
+      "sortOrder": 5,
+      "id": "pr-opener",
+      "isActive": true,
+      "createdAt": "2026-03-13T20:07:29.678Z"
+    },
+    {
+      "type": "WEEKLY",
+      "title": "Merge Storm",
+      "description": "Merge 3 PRs this week",
+      "icon": "🌪️",
+      "xpReward": 120,
+      "condition": {
+        "field": "prsMerged",
+        "op": "gte",
+        "value": 3
+      },
+      "sortOrder": 1,
+      "id": "merge-storm",
+      "isActive": true,
+      "createdAt": "2026-03-13T20:07:29.678Z"
+    },
+    {
+      "type": "WEEKLY",
+      "title": "Release Day",
+      "description": "Ship 1 release",
+      "icon": "🚀",
+      "xpReward": 150,
+      "condition": {
+        "field": "releases",
+        "op": "gte",
+        "value": 1
+      },
+      "sortOrder": 2,
+      "id": "release-day",
+      "isActive": true,
+      "createdAt": "2026-03-13T20:07:29.678Z"
+    },
+    {
+      "type": "WEEKLY",
+      "title": "Bug Terminator",
+      "description": "Close 5 issues",
+      "icon": "🐛",
+      "xpReward": 100,
+      "condition": {
+        "field": "issuesClosed",
+        "op": "gte",
+        "value": 5
+      },
+      "sortOrder": 3,
+      "id": "bug-terminator",
+      "isActive": true,
+      "createdAt": "2026-03-13T20:07:29.678Z"
+    },
+    {
+      "type": "WEEKLY",
+      "title": "Review Guru",
+      "description": "Submit 3 code reviews",
+      "icon": "👁️",
+      "xpReward": 90,
+      "condition": {
+        "field": "reviews",
+        "op": "gte",
+        "value": 3
+      },
+      "sortOrder": 4,
+      "id": "review-guru",
+      "isActive": true,
+      "createdAt": "2026-03-13T20:07:29.678Z"
+    },
+    {
+      "type": "SPECIAL",
+      "title": "Streak Legend",
+      "description": "Maintain a 30-day streak",
+      "icon": "🔥",
+      "xpReward": 500,
+      "condition": {
+        "field": "streak",
+        "op": "gte",
+        "value": 30
+      },
+      "sortOrder": 1,
+      "id": "streak-legend",
+      "isActive": true,
+      "createdAt": "2026-03-13T20:07:29.678Z"
+    },
+    {
+      "type": "SPECIAL",
+      "title": "Century Commits",
+      "description": "Push 100 commits total",
+      "icon": "💯",
+      "xpReward": 300,
+      "condition": {
+        "field": "totalCommits",
+        "op": "gte",
+        "value": 100
+      },
+      "sortOrder": 2,
+      "id": "century-commits",
+      "isActive": true,
+      "createdAt": "2026-03-13T20:07:29.678Z"
+    },
+    {
+      "type": "SPECIAL",
+      "title": "Prestige",
+      "description": "Reach Level 10",
+      "icon": "⚡",
+      "xpReward": 1000,
+      "condition": {
+        "field": "level",
+        "op": "gte",
+        "value": 10
+      },
+      "sortOrder": 3,
+      "id": "prestige",
+      "isActive": true,
+      "createdAt": "2026-03-13T20:07:29.678Z"
+    }
+  ],
+  "questProgress": [
+    {
+      "id": "1a615a28-64e9-4a43-ba74-dd42f0d3a89b",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "templateId": "merge-storm",
+      "periodKey": "2026-W11",
+      "progress": 0,
+      "target": 3,
+      "completed": false,
+      "xpAwarded": false,
+      "createdAt": "2026-03-13T20:34:47.009Z",
+      "completedAt": null
+    },
+    {
+      "id": "2dff073d-9018-493e-9e64-16b9796c43e2",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "templateId": "release-day",
+      "periodKey": "2026-W11",
+      "progress": 0,
+      "target": 1,
+      "completed": false,
+      "xpAwarded": false,
+      "createdAt": "2026-03-13T20:34:47.026Z",
+      "completedAt": null
+    },
+    {
+      "id": "c2807c13-2013-4db0-bbef-8a34e42f32e8",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "templateId": "bug-terminator",
+      "periodKey": "2026-W11",
+      "progress": 0,
+      "target": 5,
+      "completed": false,
+      "xpAwarded": false,
+      "createdAt": "2026-03-13T20:34:47.039Z",
+      "completedAt": null
+    },
+    {
+      "id": "f5913ae2-f76c-4a33-9c19-e055093e1a90",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "templateId": "review-guru",
+      "periodKey": "2026-W11",
+      "progress": 0,
+      "target": 3,
+      "completed": false,
+      "xpAwarded": false,
+      "createdAt": "2026-03-13T20:34:47.049Z",
+      "completedAt": null
+    }
+  ],
+  "badges": [
+    {
+      "name": "First Blood",
+      "description": "Push your first ever commit",
+      "icon": "🩸",
+      "rarity": "COMMON",
+      "condition": {
+        "field": "totalCommits",
+        "op": "gte",
+        "value": 1
+      },
+      "id": "first-blood",
+      "isActive": true
+    },
+    {
+      "name": "Streak Master",
+      "description": "Maintain a 7-day streak",
+      "icon": "🔥",
+      "rarity": "RARE",
+      "condition": {
+        "field": "streak",
+        "op": "gte",
+        "value": 7
+      },
+      "id": "streak-master",
+      "isActive": true
+    },
+    {
+      "name": "PR Sniper",
+      "description": "Merge 10 pull requests",
+      "icon": "🎯",
+      "rarity": "RARE",
+      "condition": {
+        "field": "totalPrsMerged",
+        "op": "gte",
+        "value": 10
+      },
+      "id": "pr-sniper",
+      "isActive": true
+    },
+    {
+      "name": "Release God",
+      "description": "Ship 5 releases",
+      "icon": "🚀",
+      "rarity": "EPIC",
+      "condition": {
+        "field": "totalReleases",
+        "op": "gte",
+        "value": 5
+      },
+      "id": "release-god",
+      "isActive": true
+    },
+    {
+      "name": "Night Owl",
+      "description": "Push a commit after midnight UTC",
+      "icon": "🦉",
+      "rarity": "COMMON",
+      "condition": {
+        "field": "nightCommit",
+        "op": "eq",
+        "value": true
+      },
+      "id": "night-owl",
+      "isActive": true
+    },
+    {
+      "name": "Bug Exterminator",
+      "description": "Close 25 issues",
+      "icon": "🐛",
+      "rarity": "EPIC",
+      "condition": {
+        "field": "totalIssuesClosed",
+        "op": "gte",
+        "value": 25
+      },
+      "id": "bug-exterminator",
+      "isActive": true
+    },
+    {
+      "name": "Open Source Hero",
+      "description": "Contribute to 10+ public repos",
+      "icon": "🌍",
+      "rarity": "LEGENDARY",
+      "condition": {
+        "field": "uniquePublicRepos",
+        "op": "gte",
+        "value": 10
+      },
+      "id": "open-source-hero",
+      "isActive": true
+    },
+    {
+      "name": "The Architect",
+      "description": "Reach Level 10 (Prestige I)",
+      "icon": "⚡",
+      "rarity": "LEGENDARY",
+      "condition": {
+        "field": "level",
+        "op": "gte",
+        "value": 10
+      },
+      "id": "the-architect",
+      "isActive": true
+    },
+    {
+      "name": "Doc Legend",
+      "description": "Update docs 20 times",
+      "icon": "📚",
+      "rarity": "RARE",
+      "condition": {
+        "field": "totalDocCommits",
+        "op": "gte",
+        "value": 20
+      },
+      "id": "doc-legend",
+      "isActive": true
+    },
+    {
+      "name": "Test Champion",
+      "description": "Write 15 test commits",
+      "icon": "🧪",
+      "rarity": "RARE",
+      "condition": {
+        "field": "totalTestCommits",
+        "op": "gte",
+        "value": 15
+      },
+      "id": "test-champion",
+      "isActive": true
+    }
+  ],
+  "userBadges": [
+    {
+      "id": "f8b98bc3-c46f-4010-a045-71c744453007",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "badgeId": "first-blood",
+      "earnedAt": "2026-03-13T20:55:40.378Z"
+    }
+  ],
+  "squads": [
+    {
+      "id": "909dc3ec-b358-4c66-89a9-56c239c604ab",
+      "name": "The-Hustlers",
+      "description": "Join here and let them witness how far above we stand.",
+      "level": 1,
+      "xp": 0,
+      "totalMembers": 1,
+      "creatorId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "createdAt": "2026-03-13T21:01:33.804Z",
+      "updatedAt": "2026-03-13T21:01:33.804Z"
+    }
+  ],
+  "squadMembers": [
+    {
+      "id": "aaaa57d1-0e1f-4567-8cef-995c1d2d6b5f",
+      "squadId": "909dc3ec-b358-4c66-89a9-56c239c604ab",
+      "userId": "36ce8a3f-87a5-4ce1-92b4-16a1f5bf5bb1",
+      "role": "LEADER",
+      "joinedAt": "2026-03-13T21:01:33.804Z"
+    }
+  ]
+}

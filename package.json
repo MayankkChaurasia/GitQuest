@@ -1,0 +1,49 @@
+{
+  "name": "commitquest",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:push": "prisma db push",
+    "db:migrate": "prisma migrate dev",
+    "db:seed": "npx ts-node --project tsconfig.json -r tsconfig-paths/register scripts/seed-lowdb.ts",
+    "db:studio": "prisma studio"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^3.6.0",
+    "@octokit/graphql": "^8.1.1",
+    "@octokit/rest": "^21.0.0",
+    "@prisma/client": "^5.14.0",
+    "@types/uuid": "^10.0.0",
+    "autoprefixer": "^10.4.19",
+    "clsx": "^2.1.1",
+    "date-fns": "^3.6.0",
+    "framer-motion": "^11.2.10",
+    "lowdb": "^7.0.1",
+    "lucide-react": "^0.395.0",
+    "next": "^14.2.0",
+    "next-auth": "^4.24.7",
+    "postcss": "^8.4.38",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "react-hook-form": "^7.51.5",
+    "recharts": "^2.12.7",
+    "tailwindcss": "^3.4.4",
+    "uuid": "^13.0.0",
+    "zod": "^3.23.8",
+    "zustand": "^4.5.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.2",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.4",
+    "prisma": "^5.14.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.4.5"
+  }
+}

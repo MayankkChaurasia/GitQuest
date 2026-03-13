@@ -1,0 +1,4 @@
+import { create } from "zustand";
+interface User { id: string; login: string; name: string; avatarUrl: string; xp: number; level: number; streak: number; streakFreezes: number; lastSyncedAt: string | null; }
+interface AppStore { user: User | null; setUser: (u: User) => void; updateXP: (xp: number) => void; syncing: boolean; setSyncing: (v: boolean) => void; notification: { msg: string; icon: string } | null; showNotification: (msg: string, icon?: string) => void; clearNotification: () => void; }
+export const useStore = create<AppStore>((set) => ({ user: null, setUser: (user) => set({ user }), updateXP: (xp) => set((s) => ({ user: s.user ? { ...s.user, xp } : null })), syncing: false, setSyncing: (syncing) => set({ syncing }), notification: null, showNotification: (msg, icon = "✓") => { set({ notification: { msg, icon } }); setTimeout(() => set({ notification: null }), 3500); }, clearNotification: () => set({ notification: null }), }));

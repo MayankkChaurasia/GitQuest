@@ -1,0 +1,230 @@
+// CommitQuest — Prisma Schema
+// Database: PostgreSQL (Neon / Supabase)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+model User {
+  id            String    @id @default(cuid())
+  githubId      String    @unique
+  login         String    @unique
+  name          String?
+  email         String?
+  avatarUrl     String?
+  bio           String?
+  publicRepos   Int       @default(0)
+  followers     Int       @default(0)
+  following     Int       @default(0)
+  githubToken   String?   // encrypted OAuth token
+  
+  // Gamification
+  xp            Int       @default(0)
+  level         Int       @default(1)
+  streak        Int       @default(0)
+  streakFreezes Int       @default(1)
+  lastActiveDay DateTime?
+  lastSyncedAt  DateTime?
+  
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  // Relations
+  dailyAggregates DailyAggregate[]
+  questProgress   QuestProgress[]
+  earnedBadges    UserBadge[]
+  squadMembership SquadMember?
+  sessions        Session[]
+  accounts        Account[]
+
+  @@map("users")
+}
+
+model DailyAggregate {
+  id            String   @id @default(cuid())
+  userId        String
+  date          DateTime @db.Date
+  commits       Int      @default(0)
+  prsOpened     Int      @default(0)
+  prsMerged     Int      @default(0)
+  issuesClosed  Int      @default(0)
+  releases      Int      @default(0)
+  reviews       Int      @default(0)
+  docCommits    Int      @default(0)
+  testCommits   Int      @default(0)
+  xpEarned      Int      @default(0)
+  rawData       Json?    // Store raw GitHub API response for re-processing
+
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, date])
+  @@map("daily_aggregates")
+}
+
+model QuestTemplate {
+  id          String   @id @default(cuid())
+  type        QuestType
+  title       String
+  description String
+  icon        String
+  xpReward    Int
+  condition   Json     // { field: "commits", operator: "gte", value: 1 }
+  isActive    Boolean  @default(true)
+  sortOrder   Int      @default(0)
+  createdAt   DateTime @default(now())
+
+  progress    QuestProgress[]
+
+  @@map("quest_templates")
+}
+
+model QuestProgress {
+  id         String        @id @default(cuid())
+  userId     String
+  templateId String
+  periodKey  String        // "2024-01-15" for daily, "2024-W03" for weekly
+  progress   Int           @default(0)
+  target     Int
+  completed  Boolean       @default(false)
+  completedAt DateTime?
+  xpAwarded  Boolean       @default(false)
+  createdAt  DateTime      @default(now())
+
+  user       User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  template   QuestTemplate @relation(fields: [templateId], references: [id])
+
+  @@unique([userId, templateId, periodKey])
+  @@map("quest_progress")
+}
+
+model Badge {
+  id          String     @id @default(cuid())
+  name        String     @unique
+  description String
+  icon        String
+  rarity      BadgeRarity
+  condition   Json       // condition to unlock
+  isActive    Boolean    @default(true)
+
+  earnedBy    UserBadge[]
+
+  @@map("badges")
+}
+
+model UserBadge {
+  id       String   @id @default(cuid())
+  userId   String
+  badgeId  String
+  earnedAt DateTime @default(now())
+
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  badge    Badge    @relation(fields: [badgeId], references: [id])
+
+  @@unique([userId, badgeId])
+  @@map("user_badges")
+}
+
+model Squad {
+  id          String   @id @default(cuid())
+  name        String   @unique
+  tag         String   @unique @db.VarChar(4)
+  description String?
+  totalXp     Int      @default(0)
+  rank        Int      @default(0)
+  createdAt   DateTime @default(now())
+
+  members     SquadMember[]
+
+  @@map("squads")
+}
+
+model SquadMember {
+  id       String   @id @default(cuid())
+  userId   String   @unique
+  squadId  String
+  role     String   @default("member") // "leader" | "member"
+  joinedAt DateTime @default(now())
+
+  user     User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  squad    Squad    @relation(fields: [squadId], references: [id])
+
+  @@map("squad_members")
+}
+
+model SyncJob {
+  id        String    @id @default(cuid())
+  userId    String
+  status    JobStatus @default(PENDING)
+  startedAt DateTime?
+  doneAt    DateTime?
+  error     String?
+  createdAt DateTime  @default(now())
+
+  @@map("sync_jobs")
+}
+
+// NextAuth required models
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@map("accounts")
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("sessions")
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+  @@map("verification_tokens")
+}
+
+enum QuestType {
+  DAILY
+  WEEKLY
+  SPECIAL
+}
+
+enum BadgeRarity {
+  COMMON
+  RARE
+  EPIC
+  LEGENDARY
+}
+
+enum JobStatus {
+  PENDING
+  RUNNING
+  DONE
+  FAILED
+}
